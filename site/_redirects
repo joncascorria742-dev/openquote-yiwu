@@ -3,15 +3,6 @@
 /privacy.html        /en/privacy/            301!
 /sample-report.html  /en/real-price-check/   301!
 
-# 旧网站用 ?lang=xx 切换语言,永久跳到对应语言首页
-/  lang=zh  /zh/  301!
-/  lang=es  /es/  301!
-/  lang=pt  /pt/  301!
-/  lang=ar  /ar/  301!
-/  lang=fr  /fr/  301!
-/  lang=ru  /ru/  301!
-/  lang=en  /en/  301!
-
 # 根域名:按浏览器语言(Accept-Language)自动跳转到对应语言版本
 # 匹配不到的语言一律默认英文(最后一行),Google 爬虫也走这一行
 # 加 ! 是强制跳转:根目录不再放网页副本,避免和 /zh/ 重复
