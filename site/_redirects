@@ -1,10 +1,16 @@
+# 旧网站(2026 年 7 月 3 日前)的网址,永久跳到新网站对应页面,避免 404
+/index.html          /en/                    301!
+/privacy.html        /en/privacy/            301!
+/sample-report.html  /en/real-price-check/   301!
+
 # 根域名:按浏览器语言(Accept-Language)自动跳转到对应语言版本
-# 匹配不到的语言一律默认英文(最后一行)
-/    /zh/    302    Language=zh
-/    /es/    302    Language=es
-/    /pt/    302    Language=pt
-/    /ar/    302    Language=ar
-/    /fr/    302    Language=fr
-/    /ru/    302    Language=ru
-/    /en/    302    Language=en
-/    /en/    302
+# 匹配不到的语言一律默认英文(最后一行),Google 爬虫也走这一行
+# 加 ! 是强制跳转:根目录不再放网页副本,避免和 /zh/ 重复
+/    /zh/    302!    Language=zh
+/    /es/    302!    Language=es
+/    /pt/    302!    Language=pt
+/    /ar/    302!    Language=ar
+/    /fr/    302!    Language=fr
+/    /ru/    302!    Language=ru
+/    /en/    302!    Language=en
+/    /en/    302!
