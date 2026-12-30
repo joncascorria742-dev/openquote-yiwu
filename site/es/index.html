@@ -134,12 +134,10 @@
       <p class="mt-4 text-sm text-slate-500">Solo cobramos nuestra propia tarifa de servicio, nunca un centavo del proveedor.</p>
     </div>
     <div class="relative">
-      <div class="rounded-3xl bg-gradient-to-br from-blue-900 to-blue-950 p-8 shadow-2xl ring-1 ring-slate-900/5 aspect-[4/3] flex flex-col items-center justify-center text-center">
-        <div class="w-16 h-16 rounded-full bg-blue-600 flex items-center justify-center shadow-lg">
-          <svg class="w-6 h-6 text-white ml-1" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-        </div>
-        <div class="mt-4 font-semibold text-blue-50">Vídeo de presentación</div>
-        <div class="mt-1 text-sm text-blue-200/70">A cámara · dentro del mercado · con la fecha del día (por grabar)</div>
+      <div class="rounded-3xl bg-gradient-to-br from-blue-900 to-blue-950 shadow-2xl ring-1 ring-slate-900/5 aspect-[4/3] overflow-hidden flex justify-center">
+        <video class="h-full aspect-[9/16]" controls playsinline preload="metadata" poster="/assets/video/yiwu-market-walkthrough-poster.jpg" aria-label="Vídeo de presentación">
+          <source src="/assets/video/yiwu-market-walkthrough.mp4" type="video/mp4" />
+        </video>
       </div>
       <div class="absolute -bottom-4 -right-4 rounded-2xl bg-white shadow-xl ring-1 ring-slate-200 px-4 py-3 hidden sm:block">
         <div class="text-2xl font-extrabold text-blue-600">$29</div>
